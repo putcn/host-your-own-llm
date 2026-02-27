@@ -32,7 +32,7 @@ Now, our choices are limited to x86 work stations and gaming PCs.
 
 They are both powerful machines, but what really makes a workstation a workstation? Can gaming PCs be so powerful to be a workstation?
 
-Short answer from my understanding is: Number of PCIe Lanes and Nothing.
+Short answer from my understanding is: Number of PCIe Lanes and No Way.
 
 You may find some workstations fitted with an 8 or less core CPU, and priced 2x or 3x that of the high-end gaming PC. The main reason behind it is the extensibility. In order to host different cards, network, graphics, or even 10 SSDs, the machine needs to have enough PCIe lanes available for them.
 
