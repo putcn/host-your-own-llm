@@ -2,7 +2,7 @@
 
 ## 1. 我实现了什么
 
-我使用两台自组的游戏电脑在家搭建了 LLM 服务器。运行 Qwen3 Coder 30B fp8 时，TPS（每秒生成 token 数）约为 40。这台服务器为我的 Claude Code 和 OpenClaw 提供 24x7 不间断服务。以下是我的探索过程。
+我使用两台自组的游戏电脑在家搭建了 LLM 服务器。运行 Qwen3.5 35B fp8 时，TPS（每秒生成 token 数）约为 40。这台服务器为我的 Claude Code 和 OpenClaw 提供 24x7 不间断服务。以下是我的探索过程。
 
 ## 2. 你是否需要自建 LLM 服务器？
 

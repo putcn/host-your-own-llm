@@ -2,7 +2,7 @@
 
 ## 1. What I Archived
 
-I used 2 gaming PCs to build my own LLM host at home. TPS rates are around 40 running Qwen3 coder 30B fp8. It powers my Claude Code and OpenClaw running 24x7. Here is my COT along the path.
+I used 2 gaming PCs to build my own LLM host at home. TPS rates are around 40 running Qwen3.5 35B fp8. It powers my Claude Code and OpenClaw running 24x7. Here is my COT along the path.
 
 ## 2. Do You Need to Host Your Own LLM?
 
@@ -32,7 +32,7 @@ Now, our choices are limited to x86 work stations and gaming PCs.
 
 They are both powerful machines, but what really makes a workstation a workstation? Can gaming PCs be so powerful to be a workstation?
 
-Short answer from my understanding is: Number of PCIe Lanes and No.
+Short answer from my understanding is: Number of PCIe Lanes and Nothing.
 
 You may find some workstations fitted with an 8 or less core CPU, and priced 2x or 3x that of the high-end gaming PC. The main reason behind it is the extensibility. In order to host different cards, network, graphics, or even 10 SSDs, the machine needs to have enough PCIe lanes available for them.
 
@@ -51,7 +51,7 @@ If you just have 2 regular PCs and 2 GPUs, congrats, you are going to setup mult
 In this case, you usually only have 1 or 2 PCIe x8 avaliable in each PC after you install your GPU. As I tested, the bandwidth required peaks at about 20G/s between nodes which is much more than most home network's bandwidth. What I recommend is to buy 2 used 56G InfiniBand PCIe cards and direct connect them with cable. This is for 2 node setup and usually good enough for 35B model, and this is exactly what I setup. You do not need to buy the 100G or faster ones, reasons are:
 
 - your bandwidth is capped by the PCIe x8
-- 30B model does not need that much band width.
+- 35B model does not need that much bandwidth.
 
 If you want to have more than 2 nodes in your cluster, buy a 56G InfiniBand switch to connect them.
 
