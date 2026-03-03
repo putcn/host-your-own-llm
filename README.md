@@ -152,7 +152,7 @@ Now let's make sure prometheus is up and running in Node A.
 
 here is the prometheus's config file.
 
-# job: vllm's IP address is just Node A's IP address
+`job_name: 'vllm'`'s IP address is just Node A's IP address
 
 ```
 global:
